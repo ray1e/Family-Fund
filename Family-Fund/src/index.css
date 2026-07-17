@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f7e7d5;
+}
+
+@theme {
+  --color-brand-primary: #f7e7d5;
+  --color-card-bg: #3d1a5e;
+}
